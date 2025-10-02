@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Visit Lesotho — Culture, Mountains & Traditions</title>
+  <meta name="description" content="Discover Lesotho's dramatic mountains, rich Basotho culture, craft, food and unforgettable experiences. Plan your trip, download a free guide, and book tours." />
+  <meta name="keywords" content="Lesotho travel, Basotho culture, Lesotho tourism, pony trekking, mountain hikes, cultural tours" />
+  <meta name="theme-color" content="#2d6cdf" />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+
+  <!-- Open Graph for social sharing -->
+  <meta property="og:title" content="Visit Lesotho — Culture, Mountains & Traditions"/>
+  <meta property="og:description" content="Discover Lesotho's dramatic mountains, rich Basotho culture and unforgettable experiences. Free travel guide and bookings."/>
+  <meta property="og:image" content="https://source.unsplash.com/1200x630/?mountain,lesotho" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yourdomain.com" />
+
+  <style>
+/* ============================= */
+/*        ROOT VARIABLES         */
+/* ============================= */
+:root {
+  --bg: #f8fbff;
+  --card: #ffffff;
+  --primary: #2d6cdf;
+  --accent: #1e4ea0;
+  --muted: #6b7280;
+  --glass: rgba(255, 255, 255, 0.85);
+  --radius: 14px;
+  --maxw: 1200px;
+}
+
+/* ============================= */
+/*          GLOBAL STYLES        */
+/* ============================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #0f172a;
+  background: linear-gradient(180deg, #f8fbff 0%, #eef6ff 100%);
+  overflow-x: hidden;
+
+  /* Background Animation */
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+/* ============================= */
+/*        CONTAINER / WRAP       */
+/* ============================= */
+.wrap {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 28px;
+}
+
+/* ============================= */
+/*            HEADER             */
+/* ============================= */
+header.site {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  justify-content: space-between;
+  padding: 18px 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 700;
+  font-size: 20px;
+  box-shadow: 0 6px 24px rgba(13, 71, 161, 0.12);
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  margin-left: 18px;
+  font-weight: 600;
+}
+
+.cta {
+  background: var(--primary);
+  color: white;
+  padding: 10px 14px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/* ============================= */
+/*            HERO               */
+/* ============================= */
+.hero {
+  margin-top: 12px;
+  background: 
+    linear-gradient(90deg, rgba(13, 71, 161, 0.06), rgba(45, 108, 223, 0.02)),
+    url('https://source.unsplash.com/1600x900/?lesotho,mountains') center/cover no-repeat;
+  border-radius: var(--radius);
+  color: white;
+  padding: 48px;
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  min-height: 340px;
+}
+
+.hero .left {
+  width: 58%;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin: 0 0 10px;
+  text-shadow: 0 6px 18px rgba(2, 6, 23, 0.35);
+}
+
+.hero p {
+  margin: 0 0 18px;
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.hero .actions {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #ffdd59;
+  color: #08203a;
+}
+
+.btn-ghost {
+  background: transparent;
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+/* ============================= */
+/*        QUICK HIGHLIGHTS       */
+/* ============================= */
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.card {
+  background: var(--glass);
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(16, 24, 40, 0.06);
+  color: #08203a;
+}
+
+.card h3 {
+  margin: 6px 0 4px;
+}
+
+.card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* ============================= */
+/*          MAIN GRID            */
+/* ============================= */
+.main-grid {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+@media (max-width: 980px) {
+  .main-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero {
+    flex-direction: column;
+  }
+  .hero .left {
+    width: 100%;
+  }
+  nav {
+    display: none;
+  }
+}
+
+/* ============================= */
+/*           SECTIONS            */
+/* ============================= */
+section {
+  margin-top: 18px;
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.experiences {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.exp-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.exp-card .meta {
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+.itinerary {
+  background: linear-gradient(180deg, #fff 0%, #f2f8ff 100%);
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.itinerary ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  color: var(--muted);
+}
+
+.faq .q {
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.contact form {
+  display: grid;
+  gap: 8px;
+}
+
+/* ============================= */
+/*            GALLERY            */
+/* ============================= */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.18s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.03);
+}
+
+/* ============================= */
+/*          NEWSLETTER           */
+/* ============================= */
+.newsletter {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.newsletter input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #e6eefb;
+}
+
+/* ============================= */
+/*             FOOTER            */
+/* ============================= */
+footer {
+  margin-top: 30px;
+  padding: 22px 0;
+  color: var(--muted);
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.badge {
+  background: #fff;
+  padding: 8px 12px;
+  border-radius: 999px;
+  box-shadow: 0 6px 24px rgba(2, 6, 23, 0.06);
+}
+
+/* ============================= */
+/*             MODAL             */
+/* ============================= */
+.modal {
+  position: fixed;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(2, 6, 23, 0.6);
+  z-index: 999;
+}
+
+.modal img {
+  max-width: 90%;
+  max-height: 86%;
+  border-radius: 10px;
+}
+
+.close {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: white;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ============================= */
+/*          UTILITY CLASSES      */
+/* ============================= */
+.muted {
+  color: var(--muted);
+}
+
+.pill {
+  display: inline-block;
+  background: #eef6ff;
+  color: var(--accent);
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+/* ============================= */
+/*        BACKGROUND ANIMATION   */
+/* ============================= */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site" role="banner">
+      <div class="brand">
+        <div class="logo">LS</div>
+        <div>
+          <div style="font-weight:800; font-size:18px">Visit Lesotho</div>
+          <div style="font-size:12px;color:var(--muted)">Mountains • Culture • Adventure</div>
+        </div>
+      </div>
+      <nav aria-label="Main navigation">
+        <a href="#experiences">Experiences</a>
+        <a href="#itineraries">Itineraries</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#events">Events</a>
+        <a href="#contact" class="cta">Book a Guide</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" aria-label="hero">
+      <div class="left">
+        <h1>Lesotho — Where Mountains Meet Culture</h1>
+        <p>Experience dramatic highlands, timeless Basotho traditions, pony-trekking trails and warm local hospitality. Authentic journeys designed by local guides.</p>
+        <div class="actions">
+          <button class="btn btn-primary" onclick="document.getElementById('downloadGuide').scrollIntoView({behavior:'smooth'})">Download Free Guide</button>
+          <button class="btn btn-ghost" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact a Local Guide</button>
+        </div>
+
+        <div style="margin-top:16px" class="muted">
+          <span class="pill">Top pick</span> <span style="margin-left:12px">Best time to visit: Apr–Oct (clear mountain skies)</span>
+        </div>
+      </div>
+      <div style="flex:1; display:flex; align-items:center; justify-content:center">
+        <div style="width:320px; background:rgba(255,255,255,0.08); padding:14px; border-radius:12px; backdrop-filter: blur(6px)">
+          <h3 style="margin:0 0 6px;color:white">Quick Highlights</h3>
+          <div class="highlights">
+            <div class="card"><h3>Hiking & Trails</h3><p>Routes for beginners to advanced — mountain passes, waterfalls and plateaus.</p></div>
+            <div class="card"><h3>Basotho Culture</h3><p>Traditional blankets, music, local crafts and village visits.</p></div>
+            <div class="card"><h3>Pony Treks</h3><p>Unique way to explore remote valleys with experienced local riders.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIN GRID -->
+    <div class="main-grid">
+      <!-- Left: Content -->
+      <main>
+
+        <!-- Experiences -->
+        <section id="experiences" aria-labelledby="exp-title">
+          <div class="section-title">
+            <h2 id="exp-title">Top Experiences</h2>
+            <small class="muted">For culture, nature and adventure</small>
+          </div>
+          <div class="experiences">
+            <article class="exp-card card" aria-label="Mountains & Hikes">
+              <img src="https://source.unsplash.com/640x360/?mountains,lesotho" alt="Mountain scenery in Lesotho">
+              <div class="meta">Mountains & Hikes</div>
+              <p class="muted">Explore highland trails, waterfalls and scenic viewpoints. Options for day-hikes and multi-day treks.</p>
+            </article>
+
+            <article class="exp-card card" aria-label="Basotho Culture">
+              <img src="https://source.unsplash.com/640x360/?basotho,blanket" alt="Basotho blanket">
+              <div class="meta">Basotho Culture & Crafts</div>
+              <p class="muted">Discover traditional blankets, weaving, storytelling & village life with cultural host visits.</p>
+            </article>
+
+            <article class="exp-card card" aria-label="Pony Trekking">
+              <img src="https://source.unsplash.com/640x360/?pony,horse,riding" alt="Pony trekking">
+              <div class="meta">Pony Trekking</div>
+              <p class="muted">Ride with experienced local riders — ideal for accessing remote scenery and summits.</p>
+            </article>
+
+            <article class="exp-card card" aria-label="Local Food & Markets">
+              <img src="https://source.unsplash.com/640x360/?food,market" alt="Local food">
+              <div class="meta">Local Food & Markets</div>
+              <p class="muted">Tasty staples, home-cooked meals, and friendly market scenes — experience authentic cuisine.</p>
+            </article>
+
+            <article class="exp-card card" aria-label="Photo & Art">
+              <img src="https://source.unsplash.com/640x360/?crafts,art" alt="Local crafts">
+              <div class="meta">Crafts & Art</div>
+              <p class="muted">Handmade crafts and vibrant artwork — great for souvenirs and supporting local artisans.</p>
+            </article>
+
+            <article class="exp-card card" aria-label="Cultural Events">
+              <img src="https://source.unsplash.com/640x360/?festival,culture" alt="Cultural festival">
+              <div class="meta">Festivals & Events</div>
+              <p class="muted">Seasonal festivals celebrating music, dance and community life — check our events calendar.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Itineraries -->
+        <section id="itineraries">
+          <div class="section-title">
+            <h2>Suggested Itineraries</h2>
+            <small class="muted">Sample plans — customize with a local guide</small>
+          </div>
+
+          <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; margin-top:12px">
+            <div class="itinerary card">
+              <h3>3-Day Highlights</h3>
+              <ul>
+                <li>Day 1: Scenic drive & village cultural visit</li>
+                <li>Day 2: Full-day mountain hike + picnic</li>
+                <li>Day 3: Pony trek and craft market</li>
+              </ul>
+              <div style="margin-top:8px"><strong class="muted">Perfect for:</strong> short trips, weekend visitors</div>
+            </div>
+
+            <div class="itinerary card">
+              <h3>7-Day Immersion</h3>
+              <ul>
+                <li>Multi-day trek, local homestay, craft workshops</li>
+                <li>Visit seasonal festivals (if available)</li>
+                <li>Photography & sunrise summit</li>
+              </ul>
+              <div style="margin-top:8px"><strong class="muted">Perfect for:</strong> immersive cultural & nature experience</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Gallery -->
+        <section id="gallery">
+          <div class="section-title">
+            <h2>Gallery</h2>
+            <small class="muted">Click to enlarge</small>
+          </div>
+          <div class="gallery" aria-hidden="false">
+            <img src="https://source.unsplash.com/800x600/?lesotho,landscape" alt="Lesotho landscape photo" onclick="openModal(this.src)">
+            <img src="https://source.unsplash.com/800x600/?lesotho,people" alt="Local people" onclick="openModal(this.src)">
+            <img src="https://source.unsplash.com/800x600/?lesotho,crafts" alt="Local crafts" onclick="openModal(this.src)">
+            <img src="https://source.unsplash.com/800x600/?lesotho,travel" alt="Travel scene" onclick="openModal(this.src)">
+            <img src="https://source.unsplash.com/800x600/?mountain,trail" alt="Trail" onclick="openModal(this.src)">
+            <img src="https://source.unsplash.com/800x600/?village,lesotho" alt="Village" onclick="openModal(this.src)">
+          </div>
+        </section>
+
+        <!-- Events / Calendar (static) -->
+        <section id="events">
+          <div class="section-title">
+            <h2>Events & Festivals</h2>
+            <small class="muted">Seasonal & annual highlights</small>
+          </div>
+          <div style="margin-top:10px" class="card">
+            <p class="muted">We list upcoming cultural festivals, local markets and music events here. For the latest dates, please contact local organizers via the booking form.</p>
+            <ul style="margin-top:8px; color:var(--muted)">
+              <li>Traditional music & dance celebrations</li>
+              <li>Seasonal market & craft fairs</li>
+              <li>Community harvest & cultural storytelling events</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="faq">
+          <div class="section-title">
+            <h2>FAQ</h2>
+            <small class="muted">Quick travel tips</small>
+          </div>
+          <div class="card">
+            <div class="q">Do I need a visa?</div>
+            <div class="muted">Visa requirements depend on your nationality — check your embassy information beforehand.</div>
+
+            <div class="q">What currency is used?</div>
+            <div class="muted">Local currency details and advice will be provided in the free travel guide.</div>
+
+            <div class="q">Is Lesotho safe for travelers?</div>
+            <div class="muted">Most visits are trouble-free. Use standard travel precautions and consult your travel insurance provider.</div>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- Right: Sidebar / Lead capture / contact -->
+      <aside>
+        <div class="card" id="downloadGuide" aria-labelledby="guideTitle">
+          <h3 id="guideTitle">Free Travel Pack</h3>
+          <p class="muted">Download our free Lesotho Travel Guide: itineraries, packing list, safety tips, and local contacts.</p>
+
+          <!-- Newsletter / lead capture -->
+          <div style="margin-top:8px">
+            <form id="leadForm" onsubmit="return submitLead(event)">
+              <input type="text" id="leadName" placeholder="Full name" required />
+              <input type="email" id="leadEmail" placeholder="Email address" required />
+              <div style="display:flex; gap:8px">
+                <input type="text" id="leadCountry" placeholder="Country" style="flex:1" />
+                <select id="leadInterested" style="width:46%">
+                  <option value="tour">Book a Tour</option>
+                  <option value="guide">Hire a Local Guide</option>
+                  <option value="info">Just the Guide</option>
+                </select>
+              </div>
+              <div style="display:flex; gap:8px; margin-top:8px">
+                <button class="btn btn-primary" type="submit">Send me the Guide</button>
+                <button class="btn" type="button" onclick="downloadBrochure()">PDF</button>
+              </div>
+              <div id="leadMsg" style="margin-top:8px; font-size:13px" class="muted"></div>
+            </form>
+          </div>
+
+          <hr style="margin:12px 0; border:none; border-top:1px solid rgba(2,6,23,0.04)">
+
+          <div>
+            <h4 style="margin:0 0 6px">Quick Contact</h4>
+            <div class="muted">Prefer a human? Send a booking request below and our local partner will reply.</div>
+            <div style="margin-top:8px">
+              <form id="contactForm" onsubmit="return submitContact(event)">
+                <input type="text" id="cname" placeholder="Your name" required/>
+                <input type="email" id="cemail" placeholder="Email" required/>
+                <input type="text" id="cphone" placeholder="Phone (optional)" />
+                <textarea id="cmessage" placeholder="I want a 3-day cultural tour..." rows="3" style="resize:none"></textarea>
+                <button class="btn btn-ghost" type="submit">Send Booking Request</button>
+                <div id="contactMsg" style="margin-top:8px" class="muted"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- small badges -->
+        <div style="margin-top:12px" class="card">
+          <div style="display:flex; gap:8px; align-items:center; justify-content:space-between">
+            <div>
+              <div style="font-weight:800">Trusted Local Guides</div>
+              <div class="muted">Handpicked by locals</div>
+            </div>
+            <div class="badge">Verified</div>
+          </div>
+        </div>
+
+        <div style="margin-top:12px" class="card">
+          <h4 style="margin:0 0 8px">Practical Info</h4>
+          <div class="muted">Best time: Apr–Oct • Languages: English & Sesotho spoken in many places • Power: check adapters</div>
+        </div>
+
+      </aside>
+    </div>
+
+    <footer>
+      <div>© <strong>Visit Lesotho</strong> • Made with care by local communities</div>
+      <div class="muted">Built for tourists — multilingual, accessible & mobile-first</div>
+    </footer>
+
+    <!-- Modal for gallery -->
+    <div id="modal" class="modal" onclick="closeModal()">
+      <span class="close" onclick="closeModal()">✕</span>
+      <img id="modalImg" src="" alt="Enlarged photo" />
+    </div>
+  </div>
+
+  <script>
+    /* ---------- Gallery modal ---------- */
+    function openModal(src){
+      const modal = document.getElementById('modal');
+      document.getElementById('modalImg').src = src;
+      modal.style.display = 'flex';
+      event && event.stopPropagation();
+    }
+    function closeModal(){
+      const modal = document.getElementById('modal');
+      modal.style.display = 'none';
+      document.getElementById('modalImg').src = '';
+    }
+
+    /* ---------- Download brochure (placeholder) ---------- */
+    function downloadBrochure(){
+      // Replace with your PDF file URL when you upload to hosting.
+      const pdfURL = 'https://example.com/lesotho-travel-guide.pdf';
+      window.open(pdfURL, '_blank');
+    }
+
+    /* ---------- Lead capture (Guide) ---------- */
+    // NOTE: Replace GOOGLE_APPS_SCRIPT_URL with your deployed Apps Script URL (instructions below).
+    const GOOGLE_APPS_SCRIPT_URL = 'https://script.google.com/macros/s/YOUR_SCRIPT_ID/exec';
+
+    async function submitLead(e){
+      e.preventDefault();
+      const name = document.getElementById('leadName').value.trim();
+      const email = document.getElementById('leadEmail').value.trim();
+      const country = document.getElementById('leadCountry').value.trim();
+      const interested = document.getElementById('leadInterested').value;
+      const msgEl = document.getElementById('leadMsg');
+      msgEl.textContent = 'Sending…';
+
+      const payload = {type:'lead', name, email, country, interested, timestamp: new Date().toISOString()};
+      try {
+        // Try to send to Google Apps Script. If not configured, fallback to mailto.
+        const res = await fetch(GOOGLE_APPS_SCRIPT_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: {'Content-Type':'application/json'},
+          body: JSON.stringify(payload)
+        });
+        // no-cors mode always succeeds — show friendly message
+        msgEl.textContent = 'Thank you! Your guide will arrive by email. (Check Spam if not received)';
+        // open brochure as immediate delivery fallback:
+        setTimeout(() => downloadBrochure(), 600);
+      } catch (err){
+        msgEl.textContent = 'Unable to send automatically — opening email client.';
+        window.location.href = `mailto:info@yourdomain.com?subject=Guide request from ${encodeURIComponent(name)}&body=Please send guide to ${encodeURIComponent(email)} (Country: ${encodeURIComponent(country)})`;
+      }
+      return false;
+    }
+
+    /* ---------- Contact form (booking request) ---------- */
+    async function submitContact(e){
+      e.preventDefault();
+      const name = document.getElementById('cname').value.trim();
+      const email = document.getElementById('cemail').value.trim();
+      const phone = document.getElementById('cphone').value.trim();
+      const message = document.getElementById('cmessage').value.trim();
+      const el = document.getElementById('contactMsg');
+      el.textContent = 'Sending request…';
+      const payload = {type:'contact', name, email, phone, message, timestamp: new Date().toISOString()};
+      try {
+        await fetch(GOOGLE_APPS_SCRIPT_URL, {
+          method:'POST',
+          mode:'no-cors',
+          headers:{'Content-Type':'application/json'},
+          body: JSON.stringify(payload)
+        });
+        el.textContent = 'Thanks — your request was sent. Our local partner will reply soon.';
+      } catch (err){
+        el.textContent = 'Error sending automatically — opening email client.';
+        window.location.href = `mailto:info@yourdomain.com?subject=Booking request from ${encodeURIComponent(name)}&body=${encodeURIComponent(message + '\n\nPhone: ' + phone)}`;
+      }
+      return false;
+    }
+
+    // Accessibility: close modal with Esc
+    document.addEventListener('keydown', (e)=>{ if (e.key === 'Escape') closeModal(); });
+  </script>
+</body>
+</html>
